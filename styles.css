@@ -356,6 +356,12 @@ a {
     color: var(--accent);
 }
 
+.press-blurb {
+    color: #888;
+    font-size: 0.95em;
+    margin: 0.5rem 0 0;
+}
+
 .paper-btn:hover {
     color: #fff;
     background: var(--accent);
